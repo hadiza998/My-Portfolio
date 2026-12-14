@@ -310,3 +310,18 @@ footer { color: var(--muted); }
   .initiative-header, .initiative-body { grid-template-columns: 1fr; }
   .initiative-institutions ul { max-width: 21rem; }
 }
+
+.venture-card { display: flex; flex-direction: column; }
+.venture-title { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: .65rem; }
+.venture-title h3 { margin: 0; }
+.venture-title img {
+  flex: none;
+  width: 5rem;
+  height: 3rem;
+  padding: .22rem;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  background: #fff;
+}
+.venture-card .button { align-self: flex-start; margin-top: auto; }
