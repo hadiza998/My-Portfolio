@@ -96,5 +96,5 @@ footer { color: var(--muted); }
   html { scroll-behavior: auto; }
 }
 .project-visual { margin: 2rem 0 0; }
-.project-visual img { width: min(100%, 17rem); height: auto; border: 1px solid var(--line); border-radius: .5rem; }
+.project-visual video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #101d18; border: 1px solid var(--line); border-radius: .5rem; }
 .project-visual figcaption { margin-top: .75rem; color: var(--muted); }
