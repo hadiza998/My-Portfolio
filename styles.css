@@ -523,3 +523,7 @@ main, section[id] { scroll-margin-top: 6rem; }
     linear-gradient(rgb(121 85 232 / 7%) 1px, transparent 1px);
   background-size: auto, 2.75rem 2.75rem, 2.75rem 2.75rem;
 }
+
+@media (min-width: 721px) {
+  .scamlab-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+}
