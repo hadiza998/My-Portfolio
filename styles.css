@@ -98,11 +98,12 @@ footer { color: var(--muted); }
 .project-card .actions { margin-top: auto; padding-top: .5rem; }
 .project-thumb { aspect-ratio: 16 / 9; margin-bottom: 1.25rem; overflow: hidden; background: var(--hero); border: 1px solid var(--line); border-radius: .35rem; }
 .project-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.lakol-thumb, .project-card:has(.scamlab-thumb) .project-thumb { width: min(100%, 20rem); }
 .lakol-thumb img { object-fit: contain; }
 .venture-card li + li { margin-top: .45rem; }
 .venture-areas { color: var(--muted); }
 .contact-actions { margin-top: 1.25rem; }
 .contact-actions .button { display: inline-flex; align-items: center; gap: .45rem; }
 .lakol-screen, .scamlab-screen { height: auto; border: 1px solid var(--line); border-radius: .5rem; }
-.lakol-screen { width: min(100%, 17rem); }
+.lakol-screen { width: min(100%, 24rem); }
 .scamlab-screen { width: 100%; }
