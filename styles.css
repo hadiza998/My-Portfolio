@@ -166,7 +166,8 @@ footer { color: var(--muted); }
 .project-title h3 { margin: 0; font: 600 clamp(1.8rem, 3.3vw, 2.35rem)/1.1 Georgia, serif; }
 .project-brand { flex: none; width: clamp(4.5rem, 23%, 6rem); }
 .project-brand img { width: 100%; height: auto; border-radius: .2rem; }
-.project-brand-scamlab img { background: #fff; }
+.project-brand-scamlab img,
+[data-theme="dark"] .project-brand-lakol img { background: #fff; }
 .project-subtitle { margin-bottom: .6rem; font-weight: 650; line-height: 1.35; }
 .project-description { flex: 1; margin-bottom: .85rem; color: var(--project-muted); line-height: 1.45; }
 .project-features {
