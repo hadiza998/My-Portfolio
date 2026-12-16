@@ -527,3 +527,40 @@ main, section[id] { scroll-margin-top: 6rem; }
 @media (min-width: 721px) {
   .scamlab-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
 }
+
+.initiative-award {
+  --award-ink: #573700;
+  --award-edge: #d7ab55;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.35rem;
+  padding: clamp(.8rem, 2.4vw, 1.25rem);
+  border: 1px solid var(--award-edge);
+  border-radius: .65rem;
+  color: var(--award-ink);
+  background: linear-gradient(115deg, #fff0c7, #fffbef);
+}
+[data-theme="dark"] .initiative-award {
+  --award-ink: #ffe2a3;
+  --award-edge: #8f682a;
+  background: linear-gradient(115deg, #3c2c15, #261e19);
+}
+.initiative-award-copy { display: flex; align-items: center; gap: .65rem; }
+.initiative-award-copy svg { flex: none; }
+.initiative-award-rank { margin: 0; font-weight: 800; font-size: clamp(1.05rem, 2.8vw, 1.5rem); }
+.initiative-award-team, .initiative-award-document p { margin: 0; font-size: .82rem; }
+.initiative-certificate {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  padding: .32rem .55rem;
+  border: 1px solid var(--award-edge);
+  border-radius: .45rem;
+  color: inherit;
+  font-weight: 700;
+}
+.initiative-certificate img { width: 2.65rem; height: auto; border-radius: .15rem; }
+.initiative-award-document p { margin-top: .25rem; }
